@@ -1,0 +1,29 @@
+============================================================
+TOP 20 PATTERN-URI DE CONFUZIE
+============================================================
+
+ 1. Tristețe → Furie               :   29 cazuri
+ 2. Neutru → Încredere             :   27 cazuri
+ 3. Neutru → Frică                 :   26 cazuri
+ 4. Neutru → Furie                 :   25 cazuri
+ 5. Tristețe → Frică               :   25 cazuri
+ 6. Tristețe → Surpriză            :   22 cazuri
+ 7. Frică → Furie                  :   19 cazuri
+ 8. Încredere → Neutru             :   19 cazuri
+ 9. Furie → Tristețe               :   15 cazuri
+10. Bucurie → Încredere            :   14 cazuri
+11. Tristețe → Neutru              :   12 cazuri
+12. Tristețe → Încredere           :   12 cazuri
+13. Neutru → Surpriză              :   12 cazuri
+14. Neutru → Tristețe              :   12 cazuri
+15. Bucurie → Neutru               :   11 cazuri
+16. Surpriză → Furie               :   11 cazuri
+17. Furie → Frică                  :   11 cazuri
+18. Bucurie → Surpriză             :   11 cazuri
+19. Încredere → Furie              :   10 cazuri
+20. Frică → Surpriză               :    9 cazuri
+
+============================================================
+Total confuzii: 444
+Total sample-uri: 818
+Rată de confuzie: 54.28%
