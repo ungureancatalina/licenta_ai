@@ -1,0 +1,64 @@
+CREATE TABLE users (
+                       id INTEGER PRIMARY KEY AUTOINCREMENT,
+                       email TEXT UNIQUE NOT NULL,
+                       password TEXT NOT NULL,
+                       name TEXT,
+                       created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE journals (
+                          id INTEGER PRIMARY KEY AUTOINCREMENT,
+                          user_id INTEGER NOT NULL,
+                          content TEXT NOT NULL,
+                          ai_sadness REAL DEFAULT 0,
+                          ai_joy REAL DEFAULT 0,
+                          ai_anger REAL DEFAULT 0,
+                          ai_fear REAL DEFAULT 0,
+                          ai_surprise REAL DEFAULT 0,
+                          ai_disgust REAL DEFAULT 0,
+                          ai_neutral REAL DEFAULT 0,
+                          created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+                          FOREIGN KEY (user_id) REFERENCES users(id)
+);
+
+CREATE TABLE stats (
+                       id INTEGER PRIMARY KEY AUTOINCREMENT,
+                       user_id INTEGER NOT NULL,
+                       total_meditation_minutes INTEGER DEFAULT 0,
+                       total_journal_entries INTEGER DEFAULT 0,
+                       streak_days INTEGER DEFAULT 0,
+                       updated_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+                       FOREIGN KEY (user_id) REFERENCES users(id)
+);
+
+CREATE TABLE affirmations (
+                              id INTEGER PRIMARY KEY AUTOINCREMENT,
+                              text TEXT NOT NULL,
+                              category TEXT
+);
+
+CREATE TABLE nova_messages (
+                               id INTEGER PRIMARY KEY AUTOINCREMENT,
+                               text TEXT NOT NULL,
+                               tone TEXT
+);
+
+CREATE TABLE goals (
+                       id INTEGER PRIMARY KEY AUTOINCREMENT,
+                       user_id INTEGER NOT NULL,
+                       breathing_minutes INTEGER,
+                       journals_per_week INTEGER,
+                       break_interval INTEGER,
+                       scrolling_limit INTEGER,
+                       updated_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+                       FOREIGN KEY (user_id) REFERENCES users(id)
+);
+
+CREATE TABLE quiz_answers (
+                              id INTEGER PRIMARY KEY AUTOINCREMENT,
+                              user_id INTEGER NOT NULL,
+                              question TEXT NOT NULL,
+                              answer TEXT NOT NULL,
+                              created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+                              FOREIGN KEY (user_id) REFERENCES users(id)
+);

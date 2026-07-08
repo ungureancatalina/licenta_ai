@@ -1,0 +1,141 @@
+.loginPage {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    color: white;
+    animation: fadeIn 1s ease;
+}
+
+.loginCard {
+    width: 420px;
+    padding: 40px 35px;
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    box-shadow:
+            0 0 30px rgba(160, 120, 255, 0.25),
+            inset 0 0 12px rgba(255, 255, 255, 0.05);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.loginTitle {
+    font-size: 2.8rem;
+    font-weight: 800;
+
+    background: linear-gradient(90deg, #d8c5ff, #a38aff, #c6b4ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    text-shadow:
+            0 0 18px rgba(170, 150, 255, 0.4),
+            0 0 35px rgba(140, 120, 255, 0.3);
+
+    margin-bottom: 30px;
+}
+
+.inputGroup {
+    width: 100%;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.inputGroup label {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.inputGroup input {
+    width: 93%;
+    padding: 14px;
+    border-radius: 12px;
+
+    font-size: 1.1rem;
+    color: white;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    background: rgba(255, 255, 255, 0.08);
+    outline: none;
+
+    transition: 0.25s ease;
+}
+
+.inputGroup input:focus {
+    border: 1px solid #b39aff;
+    box-shadow: 0 0 15px rgba(180, 150, 255, 0.4);
+}
+
+.loginButton {
+    width: 100%;
+    padding: 16px;
+    font-size: 1.2rem;
+    font-weight: 700;
+
+    background: linear-gradient(120deg, #8d73ff, #b79aff);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    color: #280c93;
+
+    box-shadow: 0 0 20px rgba(150,120,255,0.35);
+    transition: 0.25s ease;
+}
+
+.loginButton:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 35px rgba(180,140,255,0.55);
+}
+
+.switchText {
+    margin-top: 20px;
+    opacity: 0.8;
+}
+
+.switchText span {
+    color: #d8c5ff;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.passwordWrapper {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.passwordWrapper input {
+    width: 100%;
+    padding-right: 90px;
+}
+
+.showPasswordButton {
+    position: absolute;
+    right: 10px;
+    padding: 6px 10px;
+    font-size: 0.9rem;
+
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 8px;
+
+    color: white;
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.showPasswordButton:hover {
+    background: rgba(255,255,255,0.2);
+}
